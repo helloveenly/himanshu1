@@ -210,6 +210,18 @@
     --header-height: 70px;
   }
 
+  .preloader-logo {
+    width: 150px;
+  }
+
+  .navbar-logo-img {
+    height: 52px;
+  }
+
+  .navbar.scrolled .navbar-logo-img {
+    height: 44px;
+  }
+
   .container {
     padding: 0 16px;
   }
